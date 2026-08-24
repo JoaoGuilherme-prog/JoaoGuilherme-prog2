@@ -41,7 +41,7 @@ async execute({
   orderId,
   technicianId
 }: AssignOrderRequest): Promise<Order> {
-  return await this.prisma.\$transaction(async (tx) => {
+  return await this.prisma.$transaction(async (tx) => {
 
     // Verifica a quantidade de ordens ativas do técnico
     const activeOrdersCount = await tx.order.count({
