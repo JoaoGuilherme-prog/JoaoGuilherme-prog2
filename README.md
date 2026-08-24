@@ -65,13 +65,6 @@ async execute({ orderId, technicianId }: AssignOrderRequest): Promise<Order> {
 
 ---
 
-## 🌐 Links e Recursos
-* **Demonstração em Vídeo:** [Assista ao funcionamento do sistema no YouTube](https://link-para-o-video.com)
-* **Hospedagem da Aplicação:** [Acesse o sistema rodando na nuvem](https://link-do-deploy.com)
-* **Documentação da API:** [Swagger da API TechOS](https://link-da-api.com)
-
----
-
 ## 📖 Glossário Técnico do Projeto
 * **OS (Ordem de Serviço):** Registro formal de um pedido de assistência técnica.
 * **Race Condition (Condição de Corrida):** Falha que ocorre quando dois ou mais processos tentam modificar o mesmo dado simultaneamente.
